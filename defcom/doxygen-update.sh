@@ -22,7 +22,7 @@ chmod 774 *.sh
 #
 # Remove old out-of date Doxygen documentation files
 #
-cd /h/www/htdocs/dox/dward
+cd /h/www/htdocs/dox/defcom
 rm -rf *
 
 #
@@ -34,7 +34,7 @@ doxygen doxyfile.cfg
 #
 # fix permissions, (otherwise won't be able to run installdox below)
 #
-cd /h/www/htdocs/dox/dward
+cd /h/www/htdocs/dox/defcom
 chmod -R 775 *
 
 #
