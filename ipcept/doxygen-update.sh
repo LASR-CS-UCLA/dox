@@ -16,7 +16,7 @@ cvs update -P -d
 #
 # Make this script executable, for tomorrow's update!
 #
-cd /h/users/max/dox/dox
+cd /h/users/max/dox/dox/ipcept
 chmod 774 *.sh
 
 #
