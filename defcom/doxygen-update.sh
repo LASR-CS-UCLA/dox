@@ -10,31 +10,31 @@
 #
 cd /h/users/max/dox/dox
 cvs update -P -d 
-cd /h/users/max/dox/Panda
+cd /h/users/max/dox/defcom
 cvs update -P -d 
 
 #
 # Make this script executable, for tomorrow's update!
 #
-cd /h/users/max/dox/dox/panda
+cd /h/users/max/dox/dox/defcom
 chmod 774 *.sh
 
 #
-# Remove old out-of date Infiniscape Doxygen documentation files
+# Remove old out-of date Doxygen documentation files
 #
-cd /h/www/htdocs/dox/panda
+cd /h/www/htdocs/dox/dward
 rm -rf *
 
 #
 # Run doxygen
 #
-cd /h/users/max/dox/dox/panda
+cd /h/users/max/dox/dox/defcom
 doxygen doxyfile.cfg
 
 #
 # fix permissions, (otherwise won't be able to run installdox below)
 #
-cd /h/www/htdocs/dox/panda
+cd /h/www/htdocs/dox/dward
 chmod -R 775 *
 
 #
